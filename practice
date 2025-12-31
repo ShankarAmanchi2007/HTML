@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ABC College of Engineering & Technology</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1f3c88;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-style: italic;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        .sidebar {
+            width: 250px;
+            background-color: #ffffff;
+            padding: 20px;
+            border-right: 1px solid #ddd;
+            height: 100vh;
+        }
+
+        .sidebar h3 {
+            margin-top: 0;
+            color: #1f3c88;
+        }
+
+        .sidebar ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .sidebar ul li {
+            padding: 8px 0;
+        }
+
+        .sidebar ul li ul {
+            padding-left: 20px;
+        }
+
+        .sidebar a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .sidebar a:hover {
+            color: #1f3c88;
+            font-weight: bold;
+        }
+
+        .content {
+            padding: 30px;
+            flex: 1;
+        }
+
+        .content h2 {
+            color: #1f3c88;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ABC College of Engineering & Technology</h1>
+    <p>Excellence, Innovation & Holistic Development</p>
+</header>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h3>Menu</h3>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+
+            <li>
+                <strong>Faculties / Schools</strong>
+                <ul>
+                    <li><a href="#">Engineering</a></li>
+                    <li><a href="#">Management</a></li>
+                    <li><a href="#">Pharmacy</a></li>
+                    <li><a href="#">Science / Others</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#">Programs Offered</a></li>
+            <li><a href="#">Infrastructure & Facilities</a></li>
+            <li><a href="#">Research & Innovation</a></li>
+            <li><a href="#">Admission</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <h2>Latest Updates</h2>
+        <p>
+            Welcome to ABC College of Engineering & Technology.
+            Latest announcements and updates will appear here.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
